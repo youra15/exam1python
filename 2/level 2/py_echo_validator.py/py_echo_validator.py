@@ -1,9 +1,9 @@
 def echo_validator(text: str) -> bool:
-    trimmed = [c for c in text.lower() if c.isalpha()]
-    if not trimmed:
+    lettres = [c for c in text.lower() if c.isalpha()]
+    if not lettres:
         return False
     else:
-        return (trimmed == trimmed[::-1])
+        return (lettres == lettres [::-1])
 
 if __name__ == "__main__":
     print(echo_validator("racecar"))
