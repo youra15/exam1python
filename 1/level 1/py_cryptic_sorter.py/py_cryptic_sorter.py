@@ -1,13 +1,13 @@
 def cryptic_sorter(strings: list[str]) -> list[str]:
-    result = list(strings)
-    n = len(result)
+    res = list(strings)
+    n = (len(res))
     for i in range(n):
-        for j in range(n - 1):
-            cle_gauche = (len(result[j]), result[j].lower())
-            cle_droite = (len(result[j + 1]), result[j + 1].lower())
+        for j in range (n - 1):
+            cle_gauche = (len(res[j]), res[j].lower())
+            cle_droite = (len(res[j + 1]), res[j + 1].lower())
             if cle_gauche > cle_droite:
-                result[j], result[j + 1] = result[j + 1], result[j]
-    return result
+                res[j], res[j + 1] = res[j + 1], res[j]
+    return res
 
 if __name__ == "__main__":
     print(cryptic_sorter(["apple","cat","banana","dog","elephant"]))
