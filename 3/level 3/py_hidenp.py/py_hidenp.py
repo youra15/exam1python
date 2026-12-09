@@ -3,7 +3,10 @@ def hidenp(small: str, big: str) -> bool:
     for c in big:
         if i < len(small) and c == small[i]:
             i += 1
-    return i == len(small)
+    if i == len(small):
+        return True
+    else:
+        return False
 
 
 if __name__ == "__main__":
