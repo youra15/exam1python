@@ -5,3 +5,4 @@ def inter(s1: str, s2: str) -> str:
             stack.append(b)
 
     return "".join(stack)
+    
