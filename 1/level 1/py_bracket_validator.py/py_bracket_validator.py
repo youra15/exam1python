@@ -13,13 +13,3 @@ def bracket_validator(s: str) -> bool:
             if not stack or stack.pop() != pairs[c]:
                 return False
     return (len(stack) == 0)
-
-if __name__ == "__main__":
-    print(bracket_validator("()"))
-    print(bracket_validator("()[]{}"))
-    print(bracket_validator("(]"))
-    print(bracket_validator("([)]"))
-    print(bracket_validator("{[]}"))
-    print(bracket_validator("hello(world)"))
-    print(bracket_validator("((())"))
-    print(bracket_validator(""))

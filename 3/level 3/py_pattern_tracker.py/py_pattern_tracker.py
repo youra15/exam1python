@@ -1,15 +1,6 @@
 def pattern_tracker(text: str) -> int:
     count = 0
-    for n in range(len(text) - 1):
-        if text[n].isdigit() and ord(text[n]) == ord(text[n + 1]) - 1:
-            count +=1
+    for i in range(len(text) - 1):
+        if text[i:i + 2] in "0123456789":
+            count += 1
     return count
-
-if __name__ == "__main__":
-    print(pattern_tracker("123"))
-    print(pattern_tracker("12a34"))
-    print(pattern_tracker("987654321"))
-    print(pattern_tracker("01234567"))
-    print(pattern_tracker("abc"))
-    print(pattern_tracker("1a2b3c4"))
-    print(pattern_tracker("112233"))
