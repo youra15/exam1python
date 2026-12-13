@@ -6,3 +6,6 @@ def shadow_merge(list1: list[int], list2: list[int]) -> list[int]:
             if res[j] > res[j + 1]:
                 res[j], res[j + 1] = res[j + 1], res[j]
     return res
+
+def shadow_merge(list1: list[int], list2: list[int]) -> list[int]:
+    return sorted(list1 + list2)
